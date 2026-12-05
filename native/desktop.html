@@ -1,0 +1,18 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'"><meta name="viewport" content="width=device-width,initial-scale=1"><title>大肥鱼行程规划</title><style>/*DESKTOP_CSS*/</style></head><body>
+<header><strong><img src="data:image/png;base64,__ICON__" alt="">大肥鱼行程规划</strong><nav aria-label="主导航"></nav><small>参考价 · 下单前请到平台核对</small><div class="win-ops"><button data-op="hide_tray" title="隐藏窗口到系统托盘（也可直接点右上角关闭）">后台运行</button><button data-op="quit_app" title="完全关闭程序与后台服务">退出</button></div></header>
+<main id="planner">
+<section class="band"><div class="form">
+<label>出发城市 · 可选县区<button data-op="city" data-key="from" id="from">选择地区</button></label>
+<button data-op="swap" aria-label="交换出发和到达城市">⇄</button>
+<label>到达城市 · 可选县区<button data-op="city" data-key="to" id="to">选择地区</button></label>
+<label>出发日期<input id="date" type="date"></label><label>总预算 / 元<input id="budget" type="number" min="0" step="any"></label>
+<label>数据模式<select id="mode"><option>多平台实查</option><option>独立演示</option></select></label><button class="primary" id="search" data-op="search" disabled>查找出行方案</button>
+</div></section>
+<section class="workspace">
+<aside><h2>排序偏好</h2><p>只影响铁路方案顺序，机票参考价单独比较。</p><select id="sort" aria-label="排序预设"><option>均衡</option><option>价格优先</option><option>时间优先</option><option>舒适优先</option><option disabled>自定义</option></select><div id="weights"></div><hr><h2>交通方式</h2><div id="flags"></div></aside>
+<section class="results"><div class="line"><h2>出行方案</h2><span class="grow"></span><button data-op="show_purchase_drafts">购票清单</button><button data-op="show_journeys">组合走法</button><button id="cancel" data-op="cancel" disabled>停止等待</button></div><p id="summary"></p>
+<div class="line pagination"><div id="kinds"></div><span class="grow"></span><button id="prev" aria-label="上一页">‹</button><small id="page"></small><button id="next" aria-label="下一页">›</button></div><div id="cards" class="scroller" tabindex="0" aria-label="方案列表"></div></section>
+<aside class="sources"><h2>来源与价格范围</h2><h3>铁路 12306</h3><p>站到站席别参考价，未含两端接驳。</p><h3>飞猪 FlyAI</h3><p>平台页面参考票价，税费、行李和退改需核对。</p><h3>去哪儿铁路</h3><p>上游网页参考快照，不代表实时订单价。</p><button data-op="qunar_details">查看参考快照</button><button data-tab="来源平台">来源平台状态</button></aside>
+</section><div id="note"></div></main>
+<main id="other" hidden><h1 id="heading"></h1><p id="description"></p><div class="line" id="tools"></div><div id="records" class="scroller"></div></main>
+<footer><i></i><span id="status">正在连接本地行程服务…</span></footer><script>/*DESKTOP_JS*/</script></body></html>
